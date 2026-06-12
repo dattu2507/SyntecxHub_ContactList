@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="search_hint">Search by name</string>
+    <string name="import_contacts">Import contacts</string>
+    <string name="sample_contacts_status">Showing sample contacts</string>
+    <string name="imported_contacts_status">Imported %1$d device contacts</string>
+    <string name="permission_denied_status">Permission denied. Showing sample contacts.</string>
+    <string name="no_device_contacts">No device contacts found</string>
+    <string name="no_matching_contacts">No matching contacts</string>
+    <string name="unknown_contact">Unknown contact</string>
+    <string name="no_phone_number">No phone number</string>
+    <string name="contact_details">Contact Details</string>
+    <string name="back">Back</string>
+    <string name="call">Call</string>
+    <string name="no_email">No email address</string>
+</resources>

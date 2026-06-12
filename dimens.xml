@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">44dp</dimen>
+    <dimen name="top_padding">34dp</dimen>
+    <dimen name="icon_button_size">48dp</dimen>
+    <dimen name="contact_row_min_height">88dp</dimen>
+    <dimen name="item_avatar_size">60dp</dimen>
+    <dimen name="avatar_icon_padding">15dp</dimen>
+    <dimen name="detail_avatar_size">120dp</dimen>
+    <dimen name="detail_avatar_icon_padding">30dp</dimen>
+</resources>
